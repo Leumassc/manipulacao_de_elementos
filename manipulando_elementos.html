@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulando Elementos</title>
+
+
+    <script>
+        function modificaEstilo(corDeFundo, l, a){
+            //alert('A cor de fundo será alterada para ' + corDeFundo);
+
+            document.getElementById("quadrado").style.background = corDeFundo
+
+            document.getElementById("quadrado").style.width = l
+
+            document.getElementById("quadrado").style.height = a
+        }
+    </script>
+   
+
+    </head>
+    
+
+    <body>
+
+        <h3>Manipulando estilos</h3>
+
+        <button type="button" onclick="modificaEstilo('#FF0000', '250px')">Vermelho</button>
+        <button type="button" onclick="modificaEstilo('#0000FF', '150px', '20px')">Azul</button>
+        <button type="button" onclick="modificaEstilo('#32CD32', '150px', '200px')">Verde</button>
+
+        <br><br>
+
+        <div style="border: 1px solid black; width: 200px; height: 200px;" id="quadrado"></div>
+
+           
+
+    </body>
+    
+    </html>

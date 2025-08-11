@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selecionando Elementos</title>
+
+
+    <script>
+        function distribuirValor(){
+            //Selecionar valor digitado
+            var caracter = document.getElementById("entrada").value;
+
+            //limpar o campo de digitação
+            document.getElementById("entrada").value = ''
+
+            switch(caracter){
+                case 'a':
+                case 'b':
+                case 'c':
+                case 'd':
+                case 'e':
+                case 'f':
+                case 'g':
+                case 'h':
+                case 'i':
+                case 'j':
+                case 'k':
+                case 'l':
+                case 'm':
+                case 'n':
+                case 'o':
+                case 'p':
+                case 'q':
+                case 'r':
+                case 's':
+                case 't':
+                case 'u':
+                case 'v':
+                case 'w':
+                case 'x':
+                case 'y':
+                case 'z': 
+                    document.querySelector("input[placeholder='Apenas letras']").value += caracter;
+                    break;
+                
+                default:
+                    document.querySelector("input[placeholder='Apenas números']").value += caracter;
+            }
+        }
+    </script>
+   
+
+    </head>
+    
+
+    <body>
+
+        <input type="text"  placeholder="Digite algo aqui..." onkeyup="distribuirValor()" id="entrada">
+
+        <br>
+        <br>
+
+        <span>Letras</span>
+        <input type="text" disabled placeholder="Apenas letras" >
+
+        <br>
+        <br>
+
+        <span>Números</span>
+        <input type="text" disabled placeholder="Apenas números" >
+ 
+
+
+         <script>
+
+            //console.log(document.getElementById("inputTexto"));
+            //console.log(document.getElementsByTagName("input"))
+        
+          </script>
+    </body>
+    
+    </html>
